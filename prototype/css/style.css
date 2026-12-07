@@ -1,0 +1,154 @@
+/* ===== Γενικά ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f1ec;
+    color: #2b2b2b;
+    line-height: 1.5;
+}
+
+a {
+    color: #8b4513;
+}
+
+/* ===== Φόρμες (εγγραφή / σύνδεση) ===== */
+.form-container {
+    max-width: 420px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.3rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    outline: 2px solid #8b4513;
+    border-color: #8b4513;
+}
+
+.form-container button {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.8rem;
+    background-color: #8b4513;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #6f3610;
+}
+
+/* ===== Μηνύματα ===== */
+.error {
+    display: block;
+    min-height: 1.2rem;
+    color: #c0392b;
+    font-size: 0.85rem;
+}
+
+.server-errors {
+    background: #fdecea;
+    border-left: 4px solid #c0392b;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    color: #c0392b;
+}
+
+.server-errors p {
+    margin: 0.3rem 0;
+}
+
+.success-message {
+    background: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+    padding: 0.7rem 1rem;
+    margin-bottom: 1rem;
+    color: #2e7d32;
+}
+
+/* ===== Dashboard ===== */
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding: 0.8rem 1rem;
+    background: #8b4513;
+    color: #ffffff;
+}
+
+.brand {
+    font-weight: bold;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+.page-container {
+    max-width: 900px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+/* ===== Μικρές οθόνες (κινητά) ===== */
+@media (max-width: 480px) {
+    .form-container {
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+        min-height: 100vh;
+    }
+}
+/* ===== Δημόσια σελίδα ===== */
+.page-container img {
+    max-width: 100%;   /* η εικόνα δεν ξεπερνά το πλάτος της οθόνης */
+    height: auto;
+}
+
+#map {
+    height: 350px;
+    width: 100%;
+}
