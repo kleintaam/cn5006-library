@@ -1,0 +1,25 @@
+ΟΔΗΓΙΕΣ - CN5006 Μέρος Α'
+
+1. Βάλτε τον φάκελο prototype μέσα σε έναν φάκελο library,
+   στον htdocs του server:  htdocs/library/prototype
+
+2. Στο phpMyAdmin φτιάξτε βάση με όνομα: library_db
+
+3. Κάντε Import το αρχείο prototype/database/library_db.sql
+
+4. Αν χρειαστεί, αλλάξτε τα στοιχεία σύνδεσης στην αρχή του αρχείου
+   prototype/includes/Database.php
+
+   MAMP  (τρέχουσες ρυθμίσεις): PORT = 8889, USER = 'root', PASSWORD = 'root'
+   XAMPP:                       PORT = 3306, USER = 'root', PASSWORD = '' (κενός)
+
+5. Ανοίξτε τη σελίδα:
+
+   MAMP:  http://localhost:8888/library/prototype/index.php
+   XAMPP: http://localhost/library/prototype/index.php
+
+Κωδικοί εγγραφής:
+   Μέλος: MEMB2026
+   Βιβλιοθηκονόμος: LIBR2026
+
+Ο χάρτης και το μενού χρειάζονται σύνδεση στο ίντερνετ.

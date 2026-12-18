@@ -1,0 +1,303 @@
+/* =========================================================
+   Δημοτική Βιβλιοθήκη - κοινό φύλλο στυλ
+   ========================================================= */
+
+/* ----- Μεταβλητές χρωμάτων και μεγεθών -----
+   Ορίζονται μία φορά εδώ και χρησιμοποιούνται παντού, ώστε μια αλλαγή
+   χρώματος να γίνεται σε ένα μόνο σημείο. */
+:root {
+    --brown:        #8a4b2a;
+    --brown-dark:   #6d3a20;
+    --ink:          #241c16;   /* χρώμα κειμένου */
+    --muted:        #6b6058;   /* δευτερεύον κείμενο */
+    --bg:           #faf7f3;   /* φόντο σελίδας */
+    --card:         #ffffff;
+    --line:         #ece4db;   /* περιγράμματα */
+    --radius:       16px;
+    --shadow:       0 1px 2px rgba(36, 28, 22, 0.05),
+                    0 8px 24px rgba(36, 28, 22, 0.07);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: var(--brown);
+}
+
+h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+    margin: 2.5rem 0 1rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    margin: 2.5rem 0 1rem;
+}
+
+/* =========================================================
+   Φόρμες (εγγραφή / σύνδεση)
+   ========================================================= */
+
+.form-container {
+    max-width: 440px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.form-container h1 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1.9rem;
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 1.1rem;
+    margin-bottom: 0.35rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #ddd4ca;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fff;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    outline: none;
+    border-color: var(--brown);
+    /* απαλό δαχτυλίδι εστίασης αντί για το προεπιλεγμένο του browser */
+    box-shadow: 0 0 0 3px rgba(138, 75, 42, 0.15);
+}
+
+.form-container button {
+    width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.85rem;
+    background-color: var(--brown);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+.form-container button:hover {
+    background-color: var(--brown-dark);
+}
+
+.form-container button:active {
+    transform: translateY(1px);
+}
+
+.form-container > p {
+    margin-top: 1.25rem;
+    margin-bottom: 0;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+/* =========================================================
+   Μηνύματα
+   ========================================================= */
+
+.error {
+    display: block;
+    min-height: 1.2rem;
+    color: #b3261e;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+.server-errors {
+    background: #fdecea;
+    border: 1px solid #f5c6c2;
+    border-left: 4px solid #b3261e;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.25rem;
+    color: #8c1d18;
+}
+
+.server-errors p {
+    margin: 0.25rem 0;
+    font-size: 0.92rem;
+}
+
+.success-message {
+    background: #e9f6ec;
+    border: 1px solid #bfe3c8;
+    border-left: 4px solid #2e7d32;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.25rem;
+    color: #1b5e20;
+    font-size: 0.92rem;
+}
+
+/* =========================================================
+   Σελίδες με μενού (dashboard και δημόσια σελίδα)
+   ========================================================= */
+
+.page-container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 1.25rem 4rem;
+}
+
+.page-container ul {
+    padding-left: 1.2rem;
+}
+
+.page-container li {
+    margin-bottom: 0.4rem;
+}
+
+/* Εικόνες: ίδιο ύψος, στρογγυλεμένες, χωρίς παραμόρφωση */
+.page-container img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin: 1.5rem 0;
+    display: block;
+}
+
+#map {
+    height: 340px;
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* Παλιό μενού, πριν τη χρήση του Bootstrap. Μένει για συμβατότητα. */
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding: 1rem 1.5rem;
+    background: var(--brown);
+    color: #ffffff;
+}
+
+.brand {
+    font-weight: 700;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   Σελίδες σύνδεσης και εγγραφής: φωτογραφία ως φόντο
+   ========================================================= */
+
+body.auth-page {
+    /* Σκούρο ημιδιαφανές στρώμα πάνω από τη φωτογραφία,
+       ώστε να διαβάζεται η λευκή κάρτα της φόρμας. */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                      url('../pictures/library.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Σύνδεσμος προς την αρχική, πάνω από τη φόρμα */
+.site-link {
+    text-align: center;
+    margin: 2rem 0 0;
+}
+
+.site-link a {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+}
+
+.site-link a:hover {
+    text-decoration: underline;
+}
+
+body.auth-page .form-container {
+    margin-top: 1rem;
+}
+
+/* =========================================================
+   Μικρές οθόνες (κινητά)
+   ========================================================= */
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    .form-container {
+        margin: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        min-height: 100vh;
+    }
+
+    body.auth-page .form-container {
+        margin-top: 1rem;
+        border-radius: var(--radius) var(--radius) 0 0;
+    }
+
+    .page-container img,
+    #map {
+        max-height: 240px;
+        height: 240px;
+    }
+}
